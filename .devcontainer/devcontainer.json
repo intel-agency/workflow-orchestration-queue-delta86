@@ -1,5 +1,5 @@
 {
-  "name": "workflow-orchestration-queue-delta86",
+  "name": "workflow-orchestration-queue-delta86-devcontainer",
   "image": "ghcr.io/intel-agency/workflow-orchestration-queue-delta86/devcontainer:main-latest",
   "containerEnv": {
     "DOTNET_ROOT": "/usr/share/dotnet"
